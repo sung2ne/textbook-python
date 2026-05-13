@@ -1,5 +1,6 @@
 from pathlib import Path
-from openpyxl import load_workbook
+from openpyxl import Workbook, load_workbook
+from openpyxl.styles import Font, PatternFill, Alignment
 
 
 def get_header(ws):
@@ -51,8 +52,40 @@ def merge_files(file_paths):
     return header, all_rows
 
 
+def save_to_excel(header, rows, output_path):
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "전체 현황"
+
+    ws.append(header)
+
+    header_font = Font(bold=True, color="FFFFFF")
+    header_fill = PatternFill(
+        start_color="4472C4",
+        end_color="4472C4",
+        fill_type="solid"
+    )
+    header_align = Alignment(horizontal="center", vertical="center")
+
+    for cell in ws[1]:
+        cell.font = header_font
+        cell.fill = header_fill
+        cell.alignment = header_align
+
+    for row in rows:
+        ws.append(row)
+
+    for col_idx, col_header in enumerate(header, start=1):
+        col_letter = ws.cell(row=1, column=col_idx).column_letter
+        ws.column_dimensions[col_letter].width = max(len(str(col_header)) + 4, 12)
+
+    wb.save(output_path)
+    print(f"저장 완료: {output_path} (헤더 {len(header)}열, 데이터 {len(rows)}행)")
+
+
 if __name__ == "__main__":
     file_paths = sorted(Path("data").glob("*.xlsx"))
     header, all_rows = merge_files(file_paths)
-    print(f"\n헤더: {header}")
-    print(f"총 {len(all_rows)}행")
+
+    if header and all_rows:
+        save_to_excel(header, all_rows, "output/result.xlsx")
