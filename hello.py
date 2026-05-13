@@ -1,2 +1,5 @@
-print("hello, 파이썬")
-print("Git으로 버전을 관리합니다.")
+def greet(name):
+    print(f"안녕하세요, {name}님!")
+
+greet("지수")
+greet("현우")
