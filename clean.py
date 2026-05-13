@@ -38,16 +38,21 @@ def merge_sheets(wb):
 def merge_files(file_paths):
     all_rows = []
     header = None
+    total = len(file_paths)
 
-    for file_path in file_paths:
-        wb = load_workbook(file_path)
-        file_header, rows = merge_sheets(wb)
+    for i, file_path in enumerate(file_paths, start=1):
+        print(f"[{i}/{total}] 처리 중: {Path(file_path).name}", end=" ")
+        try:
+            wb = load_workbook(file_path)
+            file_header, rows = merge_sheets(wb)
 
-        if header is None:
-            header = file_header
+            if header is None:
+                header = file_header
 
-        all_rows.extend(rows)
-        print(f"  처리 완료: {file_path} ({len(rows)}행)")
+            all_rows.extend(rows)
+            print(f"-> {len(rows)}행")
+        except Exception as e:
+            print(f"-> 건너뜀 ({e})")
 
     return header, all_rows
 
@@ -79,13 +84,20 @@ def save_to_excel(header, rows, output_path):
         col_letter = ws.cell(row=1, column=col_idx).column_letter
         ws.column_dimensions[col_letter].width = max(len(str(col_header)) + 4, 12)
 
-    wb.save(output_path)
-    print(f"저장 완료: {output_path} (헤더 {len(header)}열, 데이터 {len(rows)}행)")
+    output = Path(output_path)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    wb.save(output)
+    print(f"저장 완료: {output} (헤더 {len(header)}열, 데이터 {len(rows)}행)")
 
 
 if __name__ == "__main__":
-    file_paths = sorted(Path("data").glob("*.xlsx"))
-    header, all_rows = merge_files(file_paths)
+    src = Path("data")
+    out = Path("output/result.xlsx")
 
-    if header and all_rows:
-        save_to_excel(header, all_rows, "output/result.xlsx")
+    file_paths = sorted(src.glob("*.xlsx"))
+    if not file_paths:
+        print(f"처리할 파일이 없습니다: {src}")
+    else:
+        header, all_rows = merge_files(file_paths)
+        if header and all_rows:
+            save_to_excel(header, all_rows, out)
