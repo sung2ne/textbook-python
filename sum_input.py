@@ -1,3 +1,4 @@
+# 새 파일: sum_input.py
 total = 0
 count = 0
 

@@ -1,3 +1,4 @@
+# 수정: dict_loop.py
 scores = {"지수": 92, "민준": 85, "현우": 78}
 
 if "지수" in scores:

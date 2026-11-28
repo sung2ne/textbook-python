@@ -1,3 +1,4 @@
+# 수정: dict_demo.py
 student = {"name": "지수", "age": 23, "score": 92}
 print(student.get("grade", "없음"))
 print(list(student.keys()))

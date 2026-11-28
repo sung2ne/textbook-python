@@ -1,3 +1,4 @@
+# 수정: number_game.py
 import random
 
 while True:
