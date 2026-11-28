@@ -1,3 +1,4 @@
+# 새 파일: compare_for.py
 names = ["alice", "bob", "charlie"]
 
 # for문
