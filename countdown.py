@@ -1,3 +1,4 @@
+# 수정: countdown.py
 while True:
     text = input("입력 (quit 입력 시 종료): ")
 
