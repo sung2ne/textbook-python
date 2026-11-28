@@ -1,3 +1,4 @@
+# 새 파일: task_assign.py
 def assign_tasks(members: list, tasks: list) -> dict:
     """팀원에게 작업을 순서대로 배분합니다."""
     assignment = {member: [] for member in members}

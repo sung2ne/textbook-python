@@ -1,3 +1,4 @@
+# 새 파일: safe_input.py
 def get_number(prompt: str) -> float:
     """유효한 숫자를 입력받을 때까지 반복합니다."""
     while True:
