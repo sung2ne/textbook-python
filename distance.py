@@ -1,3 +1,4 @@
+# 새 파일: distance.py
 import math
 
 def distance(p1: tuple, p2: tuple) -> float:

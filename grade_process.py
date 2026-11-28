@@ -1,3 +1,4 @@
+# 새 파일: grade_process.py
 def process_grades(scores: dict) -> dict:
     """점수를 받아 등급을 계산합니다."""
     def to_grade(score: int) -> str:

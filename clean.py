@@ -1,3 +1,4 @@
+# 수정: clean.py
 import argparse
 import logging
 from pathlib import Path
@@ -26,19 +27,15 @@ def filter_rows(ws, col_index=1, min_value=0):
     return result
 
 
-def merge_sheets(wb):
+def merge_sheets(wb, min_value=0):
     all_rows = []
     header = None
 
     for sheet_name in wb.sheetnames:
         ws = wb[sheet_name]
-        for i, row in enumerate(ws.iter_rows(values_only=True)):
-            if i == 0:
-                if header is None:
-                    header = row
-            else:
-                if any(cell is not None for cell in row):
-                    all_rows.append(row)
+        if header is None:
+            header = get_header(ws)
+        all_rows.extend(filter_rows(ws, min_value=min_value))
 
     return header, all_rows
 
@@ -53,7 +50,7 @@ def merge_files(file_paths, min_value=0):
         logging.info("[%d/%d] 처리 중: %s", i, total, Path(file_path).name)
         try:
             wb = load_workbook(file_path)
-            file_header, rows = merge_sheets(wb)
+            file_header, rows = merge_sheets(wb, min_value)
 
             if header is None:
                 header = file_header
