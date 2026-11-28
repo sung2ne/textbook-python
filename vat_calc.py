@@ -1,3 +1,4 @@
+# 새 파일: vat_calc.py
 price = 50000
 vat_rate = 0.1
 
