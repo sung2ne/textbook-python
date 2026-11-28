@@ -1,3 +1,4 @@
+# 수정: comprehension.py
 numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
 # 짝수만 골라 제곱

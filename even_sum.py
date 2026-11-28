@@ -1,3 +1,4 @@
+# 새 파일: even_sum.py
 total = 0
 
 for i in range(1, 11):
