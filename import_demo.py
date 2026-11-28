@@ -1,3 +1,4 @@
+# 새 파일: import_demo.py
 # 방식 1: 모듈 전체 import
 import math
 print(math.pi)

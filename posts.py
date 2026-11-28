@@ -1,3 +1,4 @@
+# 새 파일: posts.py
 import requests
 
 

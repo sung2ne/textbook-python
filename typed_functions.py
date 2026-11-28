@@ -1,3 +1,4 @@
+# 새 파일: typed_functions.py
 def add(a: int, b: int) -> int:
     return a + b
 
