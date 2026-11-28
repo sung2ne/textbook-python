@@ -1,3 +1,4 @@
+# 새 파일: api_json.py
 import json
 import requests
 

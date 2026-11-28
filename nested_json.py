@@ -1,3 +1,4 @@
+# 새 파일: nested_json.py
 import requests
 
 url = "https://jsonplaceholder.typicode.com/users/1"
