@@ -1,3 +1,4 @@
+# 수정: time_calc.py
 total = 227
 
 m = total // 60

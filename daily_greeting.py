@@ -1,3 +1,4 @@
+# 새 파일: daily_greeting.py
 name = "정지수"
 today = "2026-05-13"
 
