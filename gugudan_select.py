@@ -1,3 +1,4 @@
+# 새 파일: gugudan_select.py
 dan = int(input("몇 단을 출력할까요? (2~9): "))
 
 if 2 <= dan <= 9:
