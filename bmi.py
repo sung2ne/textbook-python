@@ -1,3 +1,4 @@
+# 수정: bmi.py
 # BMI 계산기 — 반복 기능 추가
 
 BMI_UNDERWEIGHT = 18.5

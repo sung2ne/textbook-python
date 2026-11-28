@@ -1,3 +1,4 @@
+# 새 파일: daily_task.py
 import random
 from datetime import date
 

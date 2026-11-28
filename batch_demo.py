@@ -1,3 +1,4 @@
+# 새 파일: batch_demo.py
 from pathlib import Path
 from openpyxl import load_workbook
 

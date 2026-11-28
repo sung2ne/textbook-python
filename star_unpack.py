@@ -1,3 +1,4 @@
+# 새 파일: star_unpack.py
 numbers = [1, 2, 3, 4, 5]
 
 first, *rest = numbers
