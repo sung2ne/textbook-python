@@ -1,3 +1,4 @@
+# 새 파일: find_negative.py
 sales = [120, 350, 80, -45, 200, 130]
 
 for sale in sales:
