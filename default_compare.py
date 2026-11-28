@@ -1,3 +1,4 @@
+# 새 파일: default_compare.py
 # int는 불변 — 문제 없음
 def add(x, n=0):
     n = n + x

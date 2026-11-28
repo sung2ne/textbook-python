@@ -1,3 +1,4 @@
+# 새 파일: typed_utils.py
 from datetime import date
 
 def days_until(target: date) -> int:
@@ -17,4 +18,4 @@ def truncate(text: str, max_len: int, suffix: str = "...") -> str:
 if __name__ == "__main__":
     print(clamp(150, 0, 100))          # 100
     print(clamp(-5, 0, 100))           # 0
-    print(truncate("안녕하세요 반갑습니다", 7))  # 안녕하세요...
+    print(truncate("안녕하세요 반갑습니다", 7))  # 안녕하세...

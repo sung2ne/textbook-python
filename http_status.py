@@ -1,3 +1,4 @@
+# 수정: http_status.py
 status = int(input("HTTP 상태 코드를 입력하세요: "))
 
 match status:

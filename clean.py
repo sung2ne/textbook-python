@@ -1,3 +1,4 @@
+# 수정: clean.py
 from openpyxl import load_workbook
 
 
