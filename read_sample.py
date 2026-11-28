@@ -1,3 +1,4 @@
+# 새 파일: read_sample.py
 from openpyxl import load_workbook
 
 wb = load_workbook("data/2024-01.xlsx")

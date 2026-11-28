@@ -1,3 +1,4 @@
+# 새 파일: score_analysis.py
 def top_n(scores: list, n: int = 3) -> list:
     """점수 튜플 리스트에서 상위 n명을 반환합니다."""
     return sorted(scores, key=lambda x: x[1], reverse=True)[:n]

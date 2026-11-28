@@ -1,3 +1,4 @@
+# 새 파일: create_sample.py
 from openpyxl import Workbook
 
 wb = Workbook()
