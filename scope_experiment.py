@@ -1,3 +1,4 @@
+# 수정: scope_experiment.py
 x = "전역"
 
 def test():

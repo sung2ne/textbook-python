@@ -1,3 +1,4 @@
+# 수정: strings.py
 raw = "   정지수   "
 
 print(raw.strip())            # "정지수" (앞뒤 공백 제거)

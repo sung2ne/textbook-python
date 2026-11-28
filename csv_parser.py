@@ -1,3 +1,4 @@
+# 새 파일: csv_parser.py
 row = "홍길동,30,서울"
 
 parts = row.split(",")

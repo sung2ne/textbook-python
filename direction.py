@@ -1,3 +1,4 @@
+# 새 파일: direction.py
 command = input("명령을 입력하세요 (up/down/left/right): ").strip().lower()
 
 match command:

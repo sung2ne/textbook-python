@@ -1,3 +1,4 @@
+# 새 파일: scope_demo.py
 x = 10          # 전역 변수
 
 def show():
