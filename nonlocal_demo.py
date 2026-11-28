@@ -1,3 +1,4 @@
+# 새 파일: nonlocal_demo.py
 def outer():
     x = 10
 

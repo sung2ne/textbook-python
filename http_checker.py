@@ -1,3 +1,4 @@
+# 새 파일: http_checker.py
 print("HTTP 상태 코드 검사기 (0 입력 시 종료)")
 
 while True:

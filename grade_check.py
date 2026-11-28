@@ -1,3 +1,4 @@
+# 새 파일: grade_check.py
 scores = [88, 72, 95, 54, 83, 67, 49, 91]
 
 total = 0

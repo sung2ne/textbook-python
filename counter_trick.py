@@ -1,3 +1,4 @@
+# 새 파일: counter_trick.py
 def count_calls(_cache={"n": 0}):
     _cache["n"] += 1
     return _cache["n"]
