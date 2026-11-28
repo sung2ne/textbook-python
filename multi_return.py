@@ -1,3 +1,4 @@
+# 새 파일: multi_return.py
 def min_max(numbers: list) -> tuple:
     return min(numbers), max(numbers)
 

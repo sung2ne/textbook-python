@@ -1,3 +1,4 @@
+# 새 파일: func_mutate.py
 def add_item(lst, item):
     lst.append(item)
 
