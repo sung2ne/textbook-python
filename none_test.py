@@ -1,3 +1,4 @@
+# 새 파일: none_test.py
 def say_hi():
     print("hi")
 

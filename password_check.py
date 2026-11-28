@@ -1,3 +1,4 @@
+# 새 파일: password_check.py
 password = input("비밀번호를 입력하세요: ")
 
 is_long = len(password) >= 8
