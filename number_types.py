@@ -1,3 +1,4 @@
+# 수정: number_types.py
 price = "3000"        # 문자열
 price_int = int(price)   # 정수로 변환
 print(price_int + 500)   # 3500

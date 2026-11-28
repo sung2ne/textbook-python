@@ -1,3 +1,4 @@
+# 새 파일: calc.py
 price = 12000
 discount_rate = 0.1
 discount = price * discount_rate
