@@ -1,3 +1,4 @@
+# 수정: scope_trap.py
 count = 0
 
 def increment():

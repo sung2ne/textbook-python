@@ -1,3 +1,4 @@
+# 새 파일: reverse_demo.py
 numbers = [1, 2, 3, 4, 5]
 
 # .reverse() — 원본 수정, 반환값은 None
