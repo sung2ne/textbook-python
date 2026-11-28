@@ -1,3 +1,4 @@
+# 수정: mutable_default.py
 def add_item(item, basket=None):
     if basket is None:
         basket = []

@@ -1,3 +1,4 @@
+# 수정: append_extend.py
 a = [1, 2, 3]
 a.append(4)
 b = [1, 2, 3]

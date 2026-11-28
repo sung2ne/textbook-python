@@ -1,7 +1,8 @@
+# 수정: bmi_commented.py
 # 상수: 세계보건기구(WHO) BMI 분류 기준
 BMI_UNDERWEIGHT = 18.5
-BMI_NORMAL = 25.0
-BMI_OVERWEIGHT = 30.0
+BMI_OVERWEIGHT = 25.0
+BMI_OBESE = 30.0
 
 # 입력: cm 단위로 받아 m로 변환
 weight = float(input("체중(kg): "))

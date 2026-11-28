@@ -1,3 +1,4 @@
+# 새 파일: try_full.py
 try:
     n = int(input("숫자: "))
     result = 100 / n

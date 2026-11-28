@@ -1,3 +1,4 @@
+# 수정: clean.py
 from pathlib import Path
 from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Font, PatternFill, Alignment
