@@ -1,3 +1,4 @@
+# 새 파일: grade.py
 score = int(input("점수를 입력하세요 (0~100): "))
 
 if score >= 90:

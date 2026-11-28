@@ -1,3 +1,4 @@
+# 새 파일: greet_by_age.py
 def greet(name, age):
     if age < 10:
         return f"안녕, {name}아!"
